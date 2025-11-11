@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peta Petualangan Aritmatika Sosial — Pos 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Tombol Musik -->
+  <button id="musicToggle" class="music-btn">🔇</button>
+
+  <!-- 🎵 Audio Elements -->
+  <audio id="bg-music" src="sounds/happy-kids-background-music.mp3" loop></audio>
+  <audio id="sound-correct" src="sounds/correct.mp3"></audio>
+  <audio id="sound-wrong" src="sounds/wrong.mp3"></audio>
+  <audio id="sound-click" src="sounds/click.mp3"></audio>
+
+  <!-- Slide 1 - Start -->
+  <div class="slide active" id="startSlide">
+    <div class="content">
+      <h1>🏕️ Pos 2 — Gunung Aritmatika</h1>
+      <p>Selamat datang, petualang! Di sini kamu akan berhadapan dengan soal-soal seru tentang untung dan rugi. Gunakan 3 hint dengan bijak, dan jangan sampai nyawamu habis!</p>
+      <button id="startBtn">Mulai Petualangan</button>
+    </div>
+  </div>
+
+  <!-- Slide 2 - Quiz -->
+  <div class="slide" id="quizSlide">
+    <div id="status">
+      ❤️ Nyawa: <span id="lives">3</span> |
+      💡 Hint: <span id="hints">3</span> |
+      🏆 Skor: <span id="score">0</span>
+    </div>
+
+    <div class="quiz-container">
+      <h2 id="question">Pertanyaan akan muncul di sini...</h2>
+      <input id="answer" type="text" placeholder="Ketik jawabanmu di sini">
+      <div id="feedback"></div>
+
+      <div class="btn-group">
+        <button id="hintBtn">💡 Hint</button>
+        <button id="submitBtn">✅ Jawab</button>
+        <button id="prevBtn" class="btn secondary">⬅️ Kembali</button>
+        <button id="nextBtn" class="btn secondary">➡️ Lanjut</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 3 - Result -->
+  <div class="slide" id="resultSlide">
+    <div class="content">
+      <h1>🎉 Selesai!</h1>
+      <p id="resultText"></p>
+      <button id="restartBtn">🔄 Ulangi Petualangan</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

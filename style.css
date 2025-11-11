@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(to top right, #83eaf1, #63a4ff);
+  color: #222;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  width: 100%;
+}
+
+.slide.active {
+  display: flex;
+  animation: fadeIn 0.8s ease;
+}
+
+.content, .quiz-container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  max-width: 600px;
+  width: 90%;
+}
+
+button {
+  margin: 8px;
+  padding: 12px 24px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #45a049;
+  transform: scale(1.05);
+}
+
+.btn.secondary {
+  background: #6c757d;
+}
+
+.music-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: rgba(255,255,255,0.8);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+  z-index: 1000;
+}
+
+.music-btn:hover {
+  transform: scale(1.1);
+}
+
+#status {
+  margin-bottom: 15px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-around;
+  font-size: 16px;
+  background: rgba(255,255,255,0.9);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#answer {
+  width: 80%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  margin: 10px 0;
+  text-align: center;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+#answer:focus {
+  border-color: #4CAF50;
+}
+
+#feedback {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
